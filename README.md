@@ -237,10 +237,10 @@ Welcome to my central Java engineering repository! This codebase brings together
 | Module | Topic Name | Theory Concepts Covered | Practical Lab Focus | Lectures | Status |
 | :--- | :--- | :--- | :--- | :---: | :---: |
 | **Module 1** | **Object Oriented Paradigm** | Procedural vs. OOP paradigm; Class, Object, Encapsulation, Abstraction, Inheritance, Polymorphism | Designing real-world entity classes & UML mapping | `1–2` | 🟢 Done |
-| **Module 2** | **Java Basics** | JDK, JRE, JVM, Bytecode; Compilation & execution; Data types, Operators, Scope, Type casting; Branch, Selection, Iteration & Jump statements | Number systems, pattern generation, menu-driven programs | `3–5` | 🟢 Done |
-| **Module 3** | **Class & Object** | Class members, Instances, `static` (variable, block, method), `final`, 1D & 2D Arrays, Command-line args, `Scanner`, Constructors, Overloading | Matrix operations, CLI argument parsing, constructor chaining | `6–9` | 🟢 Done |
-| **Module 4** | **Inheritance** | Inheritance basics, `super` keyword, Single, Multilevel & Hierarchical inheritance, Method overriding, Dynamic Method Dispatch, `abstract` class | Shape/Employee hierarchies, runtime polymorphism demos | `10–13` | 🟢 Done |
-| **Module 5** | **Interface and Package** | Interfaces, User-defined Packages, Access control specifiers, Dynamic Method Lookup, Nested Classes | Multi-package projects, interface callbacks, inner classes | `14–16` | 🟡 Active |
+| **Module 2** | **Java Basics** | JDK, JRE, JVM, Bytecode; Compilation & execution; Data types, Operators, Scope, Type casting; Branch, Selection, Iteration & Jump statements | Number systems, pattern generation, menu-driven programs | `3–5` | ⏳ Pending |
+| **Module 3** | **Class & Object** | Class members, Instances, `static` (variable, block, method), `final`, 1D & 2D Arrays, Command-line args, `Scanner`, Constructors, Overloading | Matrix operations, CLI argument parsing, constructor chaining | `6–9` | ⏳ Pending |
+| **Module 4** | **Inheritance** | Inheritance basics, `super` keyword, Single, Multilevel & Hierarchical inheritance, Method overriding, Dynamic Method Dispatch, `abstract` class | Shape/Employee hierarchies, runtime polymorphism demos | `10–13` | ⏳ Pending |
+| **Module 5** | **Interface and Package** | Interfaces, User-defined Packages, Access control specifiers, Dynamic Method Lookup, Nested Classes | Multi-package projects, interface callbacks, inner classes | `14–16` | ⏳ Pending |
 | **Module 6** | **Exception Handling** | Exception hierarchy, `try`, `catch`, `throw`, `throws`, `finally`, Checked vs. Unchecked Exceptions, User-defined exceptions | Custom exception classes (e.g., `InvalidAge`, `InsufficientBalance`) | `17–20` | ⏳ Pending |
 
 </details>
