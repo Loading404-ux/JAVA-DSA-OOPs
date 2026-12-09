@@ -61,7 +61,31 @@ public class first_basic
         //only for line change
         System.out.println();
 
+        //5.billing
+
+            float pencil_mrp=5.0f;
+            float pen_mrp=10.0f;
+            float eraser_mrp=3.0f;
+
+            System.out.println("Enter the quantities :");
+            System.out.print("Pencil :");
+                int pencil_quantity=in.nextInt();
+            System.out.print("Pen :");
+                int pen_quantity=in.nextInt();
+            System.out.print("Eraser :");
+                int eraser_quantity=in.nextInt();
+
+            double grand_total=((pencil_mrp*pencil_quantity)+(pen_mrp*pen_quantity)+(eraser_mrp*eraser_quantity))+((pencil_mrp*pencil_quantity)+(pen_mrp*pen_quantity)+(eraser_mrp*eraser_quantity))*0.18;
+            
+            System.out.println("The Total Billing Amount is : "+grand_total);
+
+
+        //only for line change
+        System.out.println();
+
         
+
+
 
 
     }
