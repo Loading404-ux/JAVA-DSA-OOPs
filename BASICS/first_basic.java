@@ -256,11 +256,11 @@ public class first_basic
 
         // 12.Sum of First N natural Numbers
 
-        System.out.println("Enter a Number of Sum of Natural Numbers :");
-            int N=in.nextInt();
+            System.out.println("Enter a Number of Sum of Natural Numbers :");
+                int N=in.nextInt();
 
-        int j=1;
-        int sum=0;
+            int j=1;
+            int sum=0;
         while(i!=N)
         {
             sum=sum+i;
