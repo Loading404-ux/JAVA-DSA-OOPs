@@ -274,5 +274,99 @@ public class first_basic
         System.out.println();
 
 
+        // 13.Reverse a Number
+
+        int num,a4,rev=0;
+
+        System.out.println("Enter a Number for reverse:");
+        num=in.nextInt();
+
+        while(num!=0)
+        {
+             a4=num%10;
+             rev=rev*10+a4;
+             num/=10;
+        }
+
+        System.out.println("The Reversed Number is : "+rev);
+
+        //only for line change
+        System.out.println();
+
+
+
+        // 14.Break Statement 
+
+        int x;
+        do{
+
+            System.out.println("Enter a Number for Break Statement :");
+            x=in.nextInt();
+
+            if(x%10==0)
+                break;
+
+            System.out.println(x);
+
+
+        }while(true);
+
+        //only for line change
+        System.out.println();
+
+
+
+        // 15.Continue Statement
+
+        boolean check=true;
+        do{
+
+            System.out.println("Enter a Number for Continue Statement :");
+            x=in.nextInt();
+
+            if(x%10==0)
+            {
+                check=false;
+                continue;
+            }
+
+            System.out.println(x);
+
+
+        }while(check);
+
+         //only for line change
+        System.out.println();
+
+
+        // 16.Prime Number Check
+
+        int primeNo;
+        boolean checkPrime=true;
+
+        System.out.println("Enter a Number to check Prime :");
+        primeNo=in.nextInt();
+
+        for(i=2;i<=Math.sqrt(primeNo);i++)
+        {
+            if(primeNo%i==0)
+            {
+                checkPrime=false;
+                break;
+            }
+        }
+
+        if(checkPrime==true)
+        {
+            System.out.println("The given number: "+primeNo+" is a PRIME number .");
+        }
+        else
+        {
+            System.out.println("The given number: "+primeNo+" is a NOT a PRIME number .");
+        }
+
+
+
+
     }
 }
